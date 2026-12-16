@@ -4,6 +4,7 @@ meta {
          description: "Renders untagged ways bright pink and bold for better visibility";
          author: "Potatoleum";
          link: "https://github.com/Potatoleum/Visible-untagged-ways";
+         icon: "untagged_ways_style_icon.svg";
 }
 
 way[!/^/][count(parent_osm_primitives()) = 0] {
