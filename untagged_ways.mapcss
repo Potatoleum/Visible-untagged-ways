@@ -1,0 +1,14 @@
+meta {
+         title: "Visible untagged ways";
+         version: "1.0";
+         description: "Renders untagged ways bright pink and bold for better visibility";
+         author: "Potatoleum";
+         link: "https://github.com/Potatoleum/Visible-untagged-ways";
+}
+
+way[!/^/][count(parent_osm_primitives()) = 0] {
+    width: 3.3;
+    color: #ff69b4;
+    opacity: 1;
+    z-index: 10;
+}
